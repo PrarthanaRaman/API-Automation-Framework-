@@ -1,0 +1,45 @@
+07:32:02.502 [main] INFO  com.api.listners.TestListeners - Test Suite Started!!!
+07:32:02.589 [main] INFO  com.api.listners.TestListeners - started!!! LoginTest
+07:32:02.590 [main] INFO  com.api.listners.TestListeners - Description!! verify that the login page is working correctly
+07:32:06.271 [main] INFO  com.api.listners.TestListeners - Passed!!! LoginTest
+07:32:06.341 [main] INFO  com.api.listners.TestListeners - Test Suite Completed!!!
+
+21:22:53.916 [main] INFO  com.api.listners.TestListeners - Test Suite Started!!!
+21:22:53.980 [main] INFO  com.api.listners.TestListeners - started!!! LoginTest
+21:22:53.980 [main] INFO  com.api.listners.TestListeners - Description!! verify that the login page is working correctly
+21:22:55.680 [main] INFO  com.api.filters.loggingFilters - Base URI : http://64.227.160.186:8080
+21:22:55.681 [main] INFO  com.api.filters.loggingFilters - Headers : Accept=*/*
+Content-Type=application/json
+21:22:55.682 [main] INFO  com.api.filters.loggingFilters - Base URI : {"username":"uday@123","password":"uday@123"}
+21:22:56.670 [main] INFO  com.api.filters.loggingFilters - status code : 200
+21:22:56.671 [main] INFO  com.api.filters.loggingFilters - response header : Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Mon, 02 Feb 2026 15:52:56 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+21:22:56.739 [main] INFO  com.api.filters.loggingFilters - response body : {
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1ZGF5QDEyMyIsImlhdCI6MTc3MDA0NzU3NiwiZXhwIjoxNzcwMDUxMTc2fQ.mY_2BhCpw6DXaTnp--qVuSnYrfbAnXch7CDw1BwO9hA",
+    "type": "Bearer",
+    "id": 1007,
+    "username": "uday@123",
+    "email": "uday123@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+21:22:56.833 [main] INFO  com.api.listners.TestListeners - Passed!!! LoginTest
+21:22:56.904 [main] INFO  com.api.listners.TestListeners - Test Suite Completed!!!
